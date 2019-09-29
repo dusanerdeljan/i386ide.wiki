@@ -1,7 +1,7 @@
 <img src="https://github.com/dusanerdeljan/i386ide/blob/master/images/wiki_cover.png" alt="Smiley face" height="100%" width="100%">
 
 
-***
+
 
 
 <div>
