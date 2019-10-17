@@ -6,5 +6,5 @@ File created for the debugging will be compiled using the Compiler options speci
 Name of the file will be the same as the name of the project that is being debugged.
 
 ## Manual debugging from the terminal
-When manually debugging, you can use any debugger you want.  
+When manually debugging, you can use `ddd` or `gdb`.  
 Just position yourself in the project folder by using the `cd` commands, and type the desired command in the build in terminal.
