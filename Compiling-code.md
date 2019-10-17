@@ -15,6 +15,8 @@ A new window will appear with the text field where you can enter new options sep
 There you also have the options to `Save` the changes, `Cancel` or `Reset to default`, witch will set the options to `-g;-m32`.
 
 ## Manually compile from terminal
+
 It is also possible to manually compile using the built-in terminal, just like you would use any other terminal for compiling.  
+Files can be compiled by using any compiler available on your system.
 
 You can either use full paths when compiling from the terminal, or position yourself in the project folder using the `cd` command, and compile the files present in the project folder without having to type in the full path of the files.
