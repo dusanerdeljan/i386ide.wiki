@@ -1,6 +1,6 @@
 # Compiling code
 For compiling code, i386ide offers one click compiling, per project compiler options, automatic linking of all the files in the project.  
-The compiled file is also automatically created when using the `Run` option.
+The compiled file is also automatically created when you use `Run` or `Debug` actions.
 
 
 ## Compiling projects
@@ -20,3 +20,8 @@ It is also possible to manually compile using the built-in terminal, just like y
 Files can be compiled by using any compiler available on your system.
 
 You can either use full paths when compiling from the terminal, or position yourself in the project folder using the `cd` command, and compile the files present in the project folder without having to type in the full path of the files.
+
+### Assemble files
+To manually assemble files use `as -o {file.o} {file.S}`
+### Linking files
+To manually link files use `ld -o {project_name.out} {file_names.o}`
