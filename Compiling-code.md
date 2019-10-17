@@ -14,6 +14,8 @@ To manually specify what options should be used when compiling the selected proj
 A new window will appear with the text field where you can enter new options separated with `;`.  
 There you also have the options to `Save` the changes, `Cancel` or `Reset to default`, witch will set the options to `-g;-m32`.
 
+For more information on gcc compiler options please visit the [gcc options-summary](https://gcc.gnu.org/onlinedocs/gcc/Option-Summary.html).
+
 ## Manually compile from terminal
 
 It is also possible to manually compile using the built-in terminal, just like you would use any other terminal for compiling.  
