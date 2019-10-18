@@ -4,7 +4,7 @@ The compiled file is also automatically created when you use `Run` or `Debug` ac
 
 
 ## Compiling projects
-To compile the code in the currently selected project click on the `Compile` button in the toolbar.  
+To compile the code in the currently selected project click on the `Compile` button in the toolbar, or use the `Ctrl + Shift + F5` shortcut.    
 A new `.out` file will be created in the project directory and will be named after the project that is being compiled.  
  
 
