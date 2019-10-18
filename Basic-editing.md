@@ -4,7 +4,7 @@ Code editing in i386ide was designed to be highly intuitive, and most of the bas
 Both manual and automatic saving is available in i386ide.
 
 User can save the currently selected file manually by using a default shortcut `Ctrl+ S`.  
-All files in the current Workspace can be saved manually by using a default shortcut `Ctrl + Shift + S`.  
+All files in the Workspace can be saved manually by using a default shortcut `Ctrl + Shift + S`.  
 In case there are any unsaved changes in the current workspace, user will be notified and asked if he wants to save or discard the changes when files are being closed.
 
 Automatic backup save is created every 5 minutes by default.  
