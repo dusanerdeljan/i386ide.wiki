@@ -1,5 +1,6 @@
 # Running code
-To run the code in the project, simply click on the `Run` button in the toolbar.  
+To run the code in the project, simply click on the `Run` button in the toolbar, or use the default hotkey `F5`.
+
 
 Project files will be automatically compiled and linked using the specified compiler options for the project. Then the created `.out` file will be started in a separate thread in a new window.
 
