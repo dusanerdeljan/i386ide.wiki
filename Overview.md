@@ -1,1 +1,10 @@
-# INSTALLING i386ide
+# Using i386ide
+
+There are many ways i386ide can be used. It can be run directly from the source code, it can be installed using scripts and it can even be run by simply downloading an executable file for the designated system.
+
+## Compatible operating systems
+
+Our IDE was designed to run on Ubuntu Linux, but it could potentially also run on different distributions of Linux with some additional setup.
+
+It was not tested on Windows or Mac OS, and it will most likely not work on those systems out of the box.
+
