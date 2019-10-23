@@ -14,6 +14,8 @@ To properly use all features of the i386ide some additional software will have t
 
 This currently includes gcc (GNU Compiler Collection) and ddd (Data display debugger).
 
+If you are using a 64-bit operating system you will also need gcc-multilib.
+
 There are some additional requirements when running from the source code that are described in detail in the Linux section.
 
 
