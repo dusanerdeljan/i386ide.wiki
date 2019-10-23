@@ -58,7 +58,9 @@ To uninstall previously installed i386ide, simply follow these steps.
 
 ## Running the program from the source code
 To run this program from the source code you need Python 3.6 or higher and you have to install PySide2 library.  
-Run command is `python3 main.py`
+Run command is `python3 main.py`  
+
+Make sure you have software listed in Common prerequisites installed.
 
 
 ### Updating your files
@@ -92,6 +94,33 @@ Simply position yourself in the folder that contains the main.py file, and run i
 ### Ubuntu 16.04
 Ubuntu 16 comes with Python 3.5 preinstalled, so you will have to install Python 3.6 or higher manually.  
 
+#### Installing python 3.6
+To install python3.6 on Ubuntu 16.04 run the following commands:  
+`sudo add-apt-repository ppa:deadsnakes/ppa`  
+`sudo apt update`  
+`sudo apt install python3.6`  
 
+#### PIP
+One way to install pip is by using curl.
 
+First install curl by using:  
+`sudo apt install curl`  
+
+After that run the following commands to install pip:  
+`sudo su`  
+`curl https://bootstrap.pypa.io/ez_setup.py -o - | python3.6`  
+`python3.6 -m easy_install pip`  
+
+To check if pip was installed for python 3.6, enter this command:  
+`python3.6 -m pip --version`  
+or if you don't have pip installed for any other version of python, you can just run:  
+`pip --version`   
+
+You can then restart your system to make sure everything is loaded.
+
+#### Pyside2
+Now you can install Pyside2 with pip by using the command:  
+`sudo -H python3.6 -m pip install pyside2`  
+or if you don't have pip installed for any other version of python:  
+`sudo -H pip install pyside2`  
 
