@@ -8,3 +8,12 @@ Our IDE was designed to run on Ubuntu Linux, but it could potentially also run o
 
 It was not tested on Windows or Mac OS, and it will most likely not work on those systems out of the box.
 
+## Additional requirements
+
+To properly use all features of the i386ide some additional software will have to be installed on the system.
+
+This currently includes gcc (GNU Compiler Collection) and ddd (Data display debugger).
+
+There are some additional requirements when running from the source code that are described in detail in the Linux section.
+
+
