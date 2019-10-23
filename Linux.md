@@ -73,6 +73,9 @@ You can also restart your computer to make sure all updates are installed and ar
 ### Ubuntu 18.04 or higher
 Python 3.6 should come preinstalled on Ubuntu 18.04.
 
+Make sure python3-dev is installed by running the command:  
+`sudo apt install python3-dev`  
+
 It is easy to install Pyside2 using pip.
 
 #### PIP
@@ -99,6 +102,7 @@ To install python3.6 on Ubuntu 16.04 run the following commands:
 `sudo add-apt-repository ppa:deadsnakes/ppa`  
 `sudo apt update`  
 `sudo apt install python3.6`  
+`sudo apt-get install python3.6-dev`
 
 #### PIP
 One way to install pip is by using curl.
@@ -123,4 +127,72 @@ Now you can install Pyside2 with pip by using the command:
 `sudo -H python3.6 -m pip install pyside2`  
 or if you don't have pip installed for any other version of python:  
 `sudo -H pip install pyside2`  
+
+After pyside2 is installed, you should be able to run the program from source code.  
+Simply position yourself in the folder that contains the main.py file, and run it by using the command:  
+`python3 main.py`  
+
+## Making your own executable with Pyinstaller
+It is possible to make your own executable from the source code by using Pyinstaller.
+
+First follow the steps from `Running the program from the source code` section for the appropriate Ubuntu version.
+
+
+#### Pyinstaller for Ubuntu 18.04 or higher
+To install pyinstaller just run the command:  
+`pip install pyinstaller`  
+
+#### Pyinstaller for Ubuntu 16.04
+One way of installing Pyinstaller (especially if you followed the instructions from `Running the program from the source code` section) is to enter these commands:  
+`sudo -H pip install -U pip setuptools`  
+`sudo -H python3.6 -m pip install pyinstaller`  
+
+### Using the pyinstaller
+To make sure all the icons are included in the program, you have to make sure to follow the procedure listed here.
+
+First, position yourself in folder where the main.py file is located.
+
+#### Make and edit .spec file
+
+To pack all resources into one executable file you need to make a .spec file by using:  
+`pyinstaller main.py --onefile`  
+
+If you instead want to put all the resources into one folder with many files, just create a .spec file with:  
+`pyinstaller main.py`
+
+Alternatively, you can try to create a spec file by using:
+`pyi-makespec main.spec --onefile` or `pyi-makespec main.spec`   
+
+After that you need to open the main.spec file and edit some lines.
+In the `a = Analysis` section you need to add the following values to the datas item:  
+`('./resources/*.png','resources')`    
+`('./resources/*.ico','resources')`  
+
+datas should now look like this:  
+`datas=[('./resources/*.png','resources'),('./resources/*.ico','resources')],`  
+That will add the icons to the executable file that will be created.
+
+
+In the `exe = EXE` section, change the name of the program to:    
+`name='i386ide',`  
+That will change the name of the executable file that will be created.
+
+Now save the changes to the main.spec file.
+
+
+#### Make the executable file and run it
+After that, to finally crate an executable file run the following command:  
+`pyinstaller main.spec`
+
+When the process is finished, you can find the created file(s) in the `dist` folder.
+
+If the spec file was created with the `--onefile` option, everything will be packed into one executable file.  
+If the spec file was created without the `--onefile` option, all files will be placed inside a folder.
+
+Now you can double click on the i386ide file in the dist folder to run the program.  
+To make sure that the i386ide file can be executed do the following:  
+1. Right click on the i386ide file, and go to properties
+2. Go to permissions tab
+3. Make sure the box is checked next to the `Allow executing file as program` option.
+  
 
