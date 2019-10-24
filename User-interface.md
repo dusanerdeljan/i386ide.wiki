@@ -10,9 +10,9 @@ This creates a highly customizable interface, that experienced users can tune to
 # Basic Layout
 
 The basic layout that you encounter when you start the application should feel familiar and intuitive, and consist of the following elements:
-* `Menu bar` at the top with drop-down menu's.
-* `Toolbar` just below the menu bar.
-* `Project explorer` on the left side
+* [Menu bar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#menu-bar) at the top with drop-down menu's.
+* [Toolbar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#toolbar) just below the menu bar.
+* [Workspace explorer](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#workspace-explorer) on the left side
 * `Code editor` in the center.
 * `Instructions widget` on the right that can be used to search up any instruction.
 * `ASCII table` just below the instructions widget.
@@ -57,3 +57,43 @@ Using this option will allow you to save all the changes you have made to you fi
 
 #### Save file  (activated via `Ctrl + S`)
 This option will save the file whose tab is currently active.
+
+## Toolbar 
+Toolbar contains the option to select a project and then 'Compile', 'Debug' or 'Run' the selected project.  
+For more information on those actions see entries for [Compiling](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code), [Debugging](https://github.com/dusanerdeljan/i386ide/wiki/Debugging-code) and [Running](https://github.com/dusanerdeljan/i386ide/wiki/Running-code) the code in the user guide.
+
+## Workspace explorer
+Workspace explorer displays the current projects and files contained in those projects in the form of a tree view.
+It can be moved to the left or the right position of the applications main window.
+
+At the top or the Workspace explorer is the name of the current workspace.
+
+All the projects in the workspace are displayed in the Workspace explorer with the option to expand or contract them to show or hide the contents of the project.
+
+Projects can contain both the Assembly (`.S`) and C language (`.C`) files.
+
+### Workspace context menu
+`Right click` on the workspace name or in the empty area in the `Workspace explorer` will open a context menu with the following actions:
+* [New project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#new-project)
+* [Import project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#import-project)
+* [Quick assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#quick-assembly-project-activated-via-ctrl--p)
+* [Open file as an assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#open-file-as-assembly-project)
+* [Save workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#save-workspace-activated-via-ctrl--shift--s)
+* [Switch workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#switch-workspace-activated-via-ctrl--w)
+* [Rename workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#rename-workspace)
+* [Update workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#update-workspace)
+
+#### New project
+This option will prompt the user to enter the name of the new project, and if the name is not taken, that project will be created in the workspace.
+
+#### Import project
+A project with all the `.S` and `.C` files can be imported by choosing the folder of the project you want to import when this option is selected.
+
+#### Open file as assembly project
+This option will prompt you to choose an Assembly (`.S`) file, and it will open that file in an completely new project with the same name. If the project with the same name already exists, then an available number will be added to the project name.
+
+#### Rename workspace
+This option will allow you to rename the workspace. Simply enter the new workspace name when prompted.
+
+#### Update workspace
+Updating the workspace will refresh the contents of the Workspace explorer.
