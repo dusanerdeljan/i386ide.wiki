@@ -10,9 +10,9 @@ This creates a highly customizable interface, that experienced users can tune to
 # Basic Layout
 
 The basic layout that you encounter when you start the application should feel familiar and intuitive, and consist of the following elements:
-* [Menu bar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#menu-bar) at the top with drop-down menu's.
-* [Toolbar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#toolbar) just below the menu bar.
-* [Workspace explorer](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#workspace-explorer) on the left side
+* [Menu bar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#menu-bar) at the top with drop-down menu's.
+* [Toolbar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#toolbar) just below the menu bar.
+* [Workspace explorer](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#workspace-explorer) on the left side
 * `Code editor` in the center.
 * `Instructions widget` on the right that can be used to search up any instruction.
 * `ASCII table` just below the instructions widget.
@@ -74,14 +74,14 @@ Projects can contain both the Assembly (`.S`) and C language (`.C`) files.
 
 ### Workspace context menu
 `Right click` on the workspace name or in the empty area in the `Workspace explorer` will open a context menu with the following actions:
-* [New project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#new-project)
-* [Import project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#import-project)
-* [Quick assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#quick-assembly-project-activated-via-ctrl--p)
-* [Open file as an assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#open-file-as-assembly-project)
-* [Save workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#save-workspace-activated-via-ctrl--shift--s)
-* [Switch workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#switch-workspace-activated-via-ctrl--w)
-* [Rename workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#rename-workspace)
-* [Update workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface/_edit#update-workspace)
+* [New project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#new-project)
+* [Import project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#import-project)
+* [Quick assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#quick-assembly-project-activated-via-ctrl--p)
+* [Open file as an assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#open-file-as-assembly-project)
+* [Save workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#save-workspace-activated-via-ctrl--shift--s)
+* [Switch workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#quick-assembly-project-activated-via-ctrl--p)
+* [Rename workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#rename-workspace)
+* [Update workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#update-workspace)
 
 #### New project
 This option will prompt the user to enter the name of the new project, and if the name is not taken, that project will be created in the workspace.
@@ -97,3 +97,34 @@ This option will allow you to rename the workspace. Simply enter the new workspa
 
 #### Update workspace
 Updating the workspace will refresh the contents of the Workspace explorer.
+
+### Project context menu
+Right clicking on the project in the Workspace explorer will bring up the context menu with  the following options:
+* Save project
+* [Compiler options](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code#compiler-options)
+* [Compile project](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code)
+* [Debug project](https://github.com/dusanerdeljan/i386ide/wiki/Debugging-code)
+* [Run project](https://github.com/dusanerdeljan/i386ide/wiki/Running-code)
+* New file
+* Import file
+* Rename project
+* Remove project
+* Delete project from disk
+
+#### Save project
+This option will save the files that are contained in the project.
+
+#### New file
+This option will prompt to you to enter the file name and choose the file type. If the file with the same name doesn't already exist in the project, then the file will be created.
+
+#### Import file
+You will be prompted to choose a location of the file you want to import in the current project. You can only import the file if the file with the same name doesn't already exist in the same project.
+
+#### Rename project
+Using this action will prompt you to type in the new name for the project. If the name if unique for the current workspace (and there is not a file with the same name on the dist at the same location), then the name of the project will be changed.
+
+#### Remove project
+This option will prompt the user to remove the project from the current workspace.
+
+#### Delete project from disk
+This option will prompt the user to delete the project contents from both the disk and the workspace.
