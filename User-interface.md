@@ -24,12 +24,12 @@ The menu bar is located at the top of the application window. It contains the `F
 
 ### File drop-down menu
 Here you can find the following functionalities:  
-* `Quick assembly project`(activated via `Ctrl + P`)
-* `New workspace` (activated via `Ctrl + N`)
-* `Open workspace` (activated via `Ctrl + O`)
-* `Switch workspace` (activated via `Ctrl + W`)
-* `Save workspace` (activated via `Ctrl + Shift + S`)
-* `Save file`  (activated via `Ctrl + S`)
+* [Quick assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#quick-assembly-project-activated-via-ctrl--p)(activated via `Ctrl + P`)
+* [New workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#new-workspace-activated-via-ctrl--n) (activated via `Ctrl + N`)
+* [Open workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#open-workspace-activated-via-ctrl--o) (activated via `Ctrl + O`)
+* [Switch workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#switch-workspace-activated-via-ctrl--w) (activated via `Ctrl + W`)
+* [Save workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#save-workspace-activated-via-ctrl--shift--s) (activated via `Ctrl + Shift + S`)
+* [Save file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#save-file--activated-via-ctrl--s)  (activated via `Ctrl + S`)
 
 #### Quick assembly project (activated via `Ctrl + P`)
 Activating this option will prompt you to enter the name of the project, and then the project and the file with the same name will be created and instantly opened in the `Code editor`.
@@ -100,16 +100,16 @@ Updating the workspace will refresh the contents of the Workspace explorer.
 
 ### Project context menu
 Right clicking on the project in the Workspace explorer will bring up the context menu with  the following options:
-* Save project
+* [Save project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#save-project)
 * [Compiler options](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code#compiler-options)
 * [Compile project](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code)
 * [Debug project](https://github.com/dusanerdeljan/i386ide/wiki/Debugging-code)
 * [Run project](https://github.com/dusanerdeljan/i386ide/wiki/Running-code)
-* New file
-* Import file
-* Rename project
-* Remove project
-* Delete project from disk
+* [New file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#new-file)
+* [Import file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#import-file)
+* [Rename project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#rename-project)
+* [Remove project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#remove-project)
+* [Delete project from disk](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#delete-project-from-disk)
 
 #### Save project
 This option will save the files that are contained in the project.
