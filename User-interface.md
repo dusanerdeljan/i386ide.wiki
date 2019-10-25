@@ -207,7 +207,7 @@ I C files elements such as functions, variables, types etc. are highlighted.
 
 ### Other prominent features
 
-It supports a variety of other features such as[code completion](https://github.com/dusanerdeljan/i386ide/wiki/Code-completion), [smart navigation](https://github.com/dusanerdeljan/i386ide/wiki/Code-navigation) etc. You can read about those feature in more detail in the [user guide](https://github.com/dusanerdeljan/i386ide/wiki/Basic-editing).
+It supports a variety of other features such as [code completion](https://github.com/dusanerdeljan/i386ide/wiki/Code-completion), [smart navigation](https://github.com/dusanerdeljan/i386ide/wiki/Code-navigation) etc. You can read about those feature in more detail in the [user guide](https://github.com/dusanerdeljan/i386ide/wiki/Basic-editing).
 
 ### Working with tabs
 When a file is opened in i386ide by double clicking on the file in the Workspace explorer, a new tab is created. That tab is unique for that file, and will show the name of the file, and indicate if the file has been changed with the `*` sign.
