@@ -14,10 +14,10 @@ The basic layout that you encounter when you start the application should feel f
 * [Toolbar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#toolbar) just below the menu bar.
 * [Workspace explorer](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#workspace-explorer) on the left side
 * [Code editor](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#code-editor) in the center.
-* [Instructions widget]() on the right that can be used to search up any instruction.
-* `ASCII table` just below the instructions widget.
-* Fully integrated `Terminal` at the bottom.
-* `Status bar` just below the terminal.
+* [Instructions widget](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#instructions-widget) on the right that can be used to search up any instruction.
+* [ASCII table](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#ascii-table) just below the instructions widget.
+* [Fully integrated Terminal](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#terminal) at the bottom.
+* [Status bar]() just below the terminal.
 
 ## Menu bar
 The menu bar is located at the top of the application window. It contains the `File`, `Edit`, `View` and `Help` drop-down menu's.  
@@ -198,7 +198,16 @@ If multiple files are selected and dragged into the Workspace explorer from the 
 ## Code editor
 Code editor takes the central place in the application. It is used to display the content of the opened file, and to allow you to edit and create your own content.
 
-It supports a variety of features such as syntax highlighting, code completion, smart navigation etc. You can read about those feature in more detail in the user guide.
+### Syntax highlighting
+Text is highlighted based on the type of file that is opened. 
+
+In assembly files many different elements are highlighted such as comments (both singleline and multiline), sections, instructions, registers, various value types, macros, labels, variables and much more.
+
+I C files elements such as functions, variables, types etc. are highlighted.
+
+### Other prominent features
+
+It supports a variety of other features such as[code completion](https://github.com/dusanerdeljan/i386ide/wiki/Code-completion), [smart navigation](https://github.com/dusanerdeljan/i386ide/wiki/Code-navigation) etc. You can read about those feature in more detail in the [user guide](https://github.com/dusanerdeljan/i386ide/wiki/Basic-editing).
 
 ### Working with tabs
 When a file is opened in i386ide by double clicking on the file in the Workspace explorer, a new tab is created. That tab is unique for that file, and will show the name of the file, and indicate if the file has been changed with the `*` sign.
@@ -237,3 +246,8 @@ It is used to display the values of the first 128 ASCII characters. It show the 
 Terminal is located at the bottom half of the main window. It show the user all the previous commands that were entered, and also allows him to enter his own commands just like he would do in built-in system terminal.
 
 You can read more about the various features of the Terminal at the [user guide section for terminal](https://github.com/dusanerdeljan/i386ide/wiki/Integrated-terminal).
+
+## Status bar
+Status bar is located at the bottom of the main window. It show information about the currently selected syntax for the file that is opened, as well as the tab width.
+
+Tab width can be changed to 2, 4 or 8 spaces in the status bar.
