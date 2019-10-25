@@ -17,7 +17,7 @@ The basic layout that you encounter when you start the application should feel f
 * [Instructions widget](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#instructions-widget) on the right that can be used to search up any instruction.
 * [ASCII table](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#ascii-table) just below the instructions widget.
 * [Fully integrated Terminal](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#terminal) at the bottom.
-* [Status bar]() just below the terminal.
+* [Status bar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#status-bar) just below the terminal.
 
 ## Menu bar
 The menu bar is located at the top of the application window. It contains the `File`, `Edit`, `View` and `Help` drop-down menu's.  
