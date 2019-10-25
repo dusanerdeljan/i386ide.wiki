@@ -13,8 +13,8 @@ The basic layout that you encounter when you start the application should feel f
 * [Menu bar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#menu-bar) at the top with drop-down menu's.
 * [Toolbar](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#toolbar) just below the menu bar.
 * [Workspace explorer](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#workspace-explorer) on the left side
-* `Code editor` in the center.
-* `Instructions widget` on the right that can be used to search up any instruction.
+* [Code editor](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#code-editor) in the center.
+* [Instructions widget]() on the right that can be used to search up any instruction.
 * `ASCII table` just below the instructions widget.
 * Fully integrated `Terminal` at the bottom.
 * `Status bar` just below the terminal.
@@ -216,3 +216,24 @@ Context menu are self explanatory and include the following options:
 * Close Unmodified
 * Close All to the Left
 * Close All to the Right
+
+When the current workspace is about to be closed, files opened in tabs are checked for any unsaved changes. If there are unsaved changes user will be prompted to save or discard those changes, or cancel the closing action.
+
+## Instructions widget
+Instructions widget is located on the right side of the main window and it is used for looking up information about the various instructions available in the assembly language.
+
+These are the same descriptions that are shown in the tooltips that appear when you hover over the instruction in the code editor.
+
+### Searching for instructions
+To search for an instruction simply enter the name of the instruction you want to know about in the input field.  
+Once the name is entered, if available, information about that instruction will be displayed below the input field.
+
+## ASCII table
+You can find this widget on the right side, just below the Instructions widget. 
+
+It is used to display the values of the first 128 ASCII characters. It show the decimal, octal and hexadecimal value of each character.
+
+## Terminal
+Terminal is located at the bottom half of the main window. It show the user all the previous commands that were entered, and also allows him to enter his own commands just like he would do in built-in system terminal.
+
+You can read more about the various features of the Terminal at the [user guide section for terminal](https://github.com/dusanerdeljan/i386ide/wiki/Integrated-terminal).
