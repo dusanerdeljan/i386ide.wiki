@@ -218,7 +218,7 @@ One way to close the tab is to click on the `X` button in the top right corner o
 If the file you are about to close was changed, you will be prompted to cancel you action or save or discard the changes you have made to that file.
 
 It is also possible to bring up the context menu for tabs by right clicking on the tab.
-Context menu are self explanatory and include the following options:
+Context menu actions are self explanatory and include the following options:
 * Close
 * Close Others
 * Close All
