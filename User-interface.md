@@ -5,7 +5,7 @@ On the one hand, the default interface in i386ide was made with the idea to be h
 We tried to pick the most useful tools that a beginner will need, and make those tools available from the get-go.
 
 On the other hand, the whole interface is a collection of widgets that the user can individually move, show or hide.  
-This creates a highly customizable interface, that experienced users can tune to their liking.  
+This creates a highly customizable interface that experienced users can tune to their liking.  
 
 # Basic Layout
 
@@ -58,6 +58,27 @@ Using this option will allow you to save all the changes you have made to you fi
 #### Save file  (activated via `Ctrl + S`)
 This option will save the file whose tab is currently active.
 
+### Edit drop-down menu
+Here you can find the following actions:
+* [Find and replace](https://github.com/dusanerdeljan/i386ide/wiki/Basic-editing#find-and-replace)
+* [Edit default workspace](https://github.com/dusanerdeljan/i386ide/wiki/Settings#default-workspace)
+* [Edit code snippets](https://github.com/dusanerdeljan/i386ide/wiki/Settings#edit-code-snippets)
+* [Edit IDE settings](https://github.com/dusanerdeljan/i386ide/wiki/Settings#edit-ide-settings)
+
+### View drop-down menu
+In the view drop-down menu you can toggle the visibility of the widgets in the program such as:
+* Terminal
+* Workspace explorer
+* Instructions help
+* ASCII table
+* Toolbar
+
+### Help drop-down menu
+Here you can find the `About` option that displays some basic information's about i386ide.
+
+This whole guide can also be accessed by choosing the `Getting started` action.
+
+
 ## Toolbar 
 Toolbar contains the option to select a project and then 'Compile', 'Debug' or 'Run' the selected project.  
 For more information on those actions see entries for [Compiling](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code), [Debugging](https://github.com/dusanerdeljan/i386ide/wiki/Debugging-code) and [Running](https://github.com/dusanerdeljan/i386ide/wiki/Running-code) the code in the user guide.
@@ -76,6 +97,7 @@ Projects can contain both the Assembly (`.S`) and C language (`.C`) files.
 `Right click` on the workspace name or in the empty area in the `Workspace explorer` will open a context menu with the following actions:
 * [New project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#new-project)
 * [Import project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#import-project)
+* [Show in files]()
 * [Quick assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#quick-assembly-project-activated-via-ctrl--p)
 * [Open file as an assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#open-file-as-assembly-project)
 * [Save workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#save-workspace-activated-via-ctrl--shift--s)
@@ -88,6 +110,9 @@ This option will prompt the user to enter the name of the new project, and if th
 
 #### Import project
 A project with all the `.S` and `.C` files can be imported by choosing the folder of the project you want to import when this option is selected.
+
+#### Show in files
+Workspace folder will be opened in file explorer.
 
 #### Open file as assembly project
 This option will prompt you to choose an Assembly (`.S`) file, and it will open that file in an completely new project with the same name. If the project with the same name already exists, then an available number will be added to the project name.
@@ -105,6 +130,7 @@ Right clicking on the project in the Workspace explorer will bring up the contex
 * [Compile project](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code)
 * [Debug project](https://github.com/dusanerdeljan/i386ide/wiki/Debugging-code)
 * [Run project](https://github.com/dusanerdeljan/i386ide/wiki/Running-code)
+* [Show in files]()
 * [New file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#new-file)
 * [Import file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#import-file)
 * [Rename project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#rename-project)
@@ -113,6 +139,9 @@ Right clicking on the project in the Workspace explorer will bring up the contex
 
 #### Save project
 This option will save the files that are contained in the project.
+
+#### Show in files
+This will open the project folder in the file explorer.
 
 #### New file
 This option will prompt to you to enter the file name and choose the file type. If the file with the same name doesn't already exist in the project, then the file will be created.
