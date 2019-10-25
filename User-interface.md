@@ -97,7 +97,7 @@ Projects can contain both the Assembly (`.S`) and C language (`.C`) files.
 `Right click` on the workspace name or in the empty area in the `Workspace explorer` will open a context menu with the following actions:
 * [New project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#new-project)
 * [Import project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#import-project)
-* [Show in files]()
+* [Show in files](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#show-in-files)
 * [Quick assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#quick-assembly-project-activated-via-ctrl--p)
 * [Open file as an assembly project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#open-file-as-assembly-project)
 * [Save workspace](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#save-workspace-activated-via-ctrl--shift--s)
@@ -130,7 +130,7 @@ Right clicking on the project in the Workspace explorer will bring up the contex
 * [Compile project](https://github.com/dusanerdeljan/i386ide/wiki/Compiling-code)
 * [Debug project](https://github.com/dusanerdeljan/i386ide/wiki/Debugging-code)
 * [Run project](https://github.com/dusanerdeljan/i386ide/wiki/Running-code)
-* [Show in files]()
+* [Show in files](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#show-in-files-1)
 * [New file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#new-file)
 * [Import file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#import-file)
 * [Rename project](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#rename-project)
@@ -157,3 +157,22 @@ This option will prompt the user to remove the project from the current workspac
 
 #### Delete project from disk
 This option will prompt the user to delete the project contents from both the disk and the workspace.
+
+### File context menu
+The following actions are available for files in the context menu:
+* [Show in files]()
+* [Save file]()
+* [Rename file]()
+* [Delete file]()
+
+#### Show in files
+This action will open the location on the disc where the file is located, and highlight the file in the file explorer.
+
+#### Save file
+This option will save just the selected file at the location where it is located.
+
+#### Rename file
+User will be prompted to enter the new name for the file. If the new name is unique to the project where the file is located then the rename action will be successful.
+
+#### Delete file
+This option will  delete the file from the disc.
