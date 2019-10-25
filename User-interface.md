@@ -160,10 +160,10 @@ This option will prompt the user to delete the project contents from both the di
 
 ### File context menu
 The following actions are available for files in the context menu:
-* [Show in files]()
-* [Save file]()
-* [Rename file]()
-* [Delete file]()
+* [Show in files](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#show-in-files-2)
+* [Save file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#save-file)
+* [Rename file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#rename-file)
+* [Delete file](https://github.com/dusanerdeljan/i386ide/wiki/User-interface#delete-file)
 
 #### Show in files
 This action will open the location on the disc where the file is located, and highlight the file in the file explorer.
@@ -176,3 +176,43 @@ User will be prompted to enter the new name for the file. If the new name is uni
 
 #### Delete file
 This option will  delete the file from the disc.
+
+### Drag and drop 
+It is possible to drag and drop files, or even whole projects into the current workspace by simply dragging and dropping the file from the file system into the Workspace explorer.
+
+If the file is dropped in the text field, then the path to that file will be inserted in that text fiels.
+
+#### Importing projects with drag and drop
+To import a whole project, simply drag it into the Workspace explorer, and the project will be included in the workspace.
+If the project with the same name already exists in the workspace, first available number will be added to the imported projects name.
+
+#### Importing files with drag and drop
+To import the file in the project, simply drag the file from the file explorer to the project you want to import it in. If the file with the same name already exists in the project it will not be imported.  
+
+Importing multiple files to the project works the same way. Simply select multiple files in the files explorer, and drag and drop them into the project you want to import them in.
+
+Files can also be imported as individual project. To create an individual project from file simply drag the file from the file explorer to the empty area of the Workspace explorer or to the Workspace name and the new project with the same name will be created. If the project with the same name already exists, first available number will be added to the imported projects name.
+
+If multiple files are selected and dragged into the Workspace explorer from the file explorer, then a new project will be created that will include all the selected files.
+
+## Code editor
+Code editor takes the central place in the application. It is used to display the content of the opened file, and to allow you to edit and create your own content.
+
+It supports a variety of features such as syntax highlighting, code completion, smart navigation etc. You can read about those feature in more detail in the user guide.
+
+### Working with tabs
+When a file is opened in i386ide by double clicking on the file in the Workspace explorer, a new tab is created. That tab is unique for that file, and will show the name of the file, and indicate if the file has been changed with the `*` sign.
+
+It is possible to open multiple files in multiple tabs. 
+
+One way to close the tab is to click on the `X` button in the top right corner of the tab.
+If the file you are about to close was changed, you will be prompted to cancel you action or save or discard the changes you have made to that file.
+
+It is also possible to bring up the context menu for tabs by right clicking on the tab.
+Context menu are self explanatory and include the following options:
+* Close
+* Close Others
+* Close All
+* Close Unmodified
+* Close All to the Left
+* Close All to the Right
