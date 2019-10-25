@@ -1,5 +1,6 @@
 # Tips
-Some useful features of the i386ide will be listed here.
+Some select features of the i386ide are listed here.
+To discover more advanced features, please refer to the user guide.
 
 ## Tab switcher
 To switch between the active tabs you can use the Tab switcher by activating it with `Ctrl + Tab` buttons.
