@@ -2,7 +2,11 @@
 
 Our IDE was designed and tested to work on Linux Ubuntu 16.04 or higher.  
 
-Although we will continue to test i386ide on other Linux distributions, and will update appropriate sections of this guide as the tests continue.
+It was also tested on different Linux distributions, and so far it works on:
+* [Ubuntu 16.04 and higher]()  
+* [Debian 10.1.0]()  
+* [Mint 19.2]()  
+* [Fedora 30.1.2]()
 
 # UBUNTU
 
@@ -194,6 +198,20 @@ To make sure that the i386ide file can be executed do the following:
 1. Right click on the i386ide file, and go to properties
 2. Go to permissions tab
 3. Make sure the box is checked next to the `Allow executing file as program` option.
+
+# Debian
+It is possible to run i386ide on Debian. 
+
+It was tested on Debian 10.1.0.
+
+Because of the similarities, you should just follow the guide for [Ubuntu 18.04](https://github.com/dusanerdeljan/i386ide/wiki/Linux#ubuntu)
+
+# Mint
+It is possible to run i386ide on Mint.
+
+It was tested on Mint 19.2.
+
+Because of the similarities, you should just follow the guide for [Ubuntu 18.04](https://github.com/dusanerdeljan/i386ide/wiki/Linux#ubuntu)
 
 # Fedora
   
