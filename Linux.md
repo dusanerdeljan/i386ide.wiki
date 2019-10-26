@@ -3,10 +3,10 @@
 Our IDE was designed and tested to work on Linux Ubuntu 16.04 or higher.  
 
 It was also tested on different Linux distributions, and so far it works on:
-* [Ubuntu 16.04 and higher]()  
-* [Debian 10.1.0]()  
-* [Mint 19.2]()  
-* [Fedora 30.1.2]()
+* [Ubuntu 16.04 and higher](https://github.com/dusanerdeljan/i386ide/wiki/Linux#ubuntu)  
+* [Debian 10.1.0](https://github.com/dusanerdeljan/i386ide/wiki/Linux#debian)  
+* [Mint 19.2](https://github.com/dusanerdeljan/i386ide/wiki/Linux#mint)  
+* [Fedora 30.1.2](https://github.com/dusanerdeljan/i386ide/wiki/Linux#fedora)
 
 # UBUNTU
 
