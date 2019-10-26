@@ -90,6 +90,8 @@ If it is not installed, you should run this command to install it:
 
 Now you can use pip3 to install additional libraries.
 
+If you have pip installed for Python2, then run all the commands with `pip3` instad of `pip`.
+
 #### Pyside2
 Now that you have pip3 installed, simply use the following command to install Pyside2:  
 `pip3 install pyside2`
@@ -145,6 +147,9 @@ First follow the steps from `Running the program from the source code` section f
 #### Pyinstaller for Ubuntu 18.04 or higher
 To install pyinstaller just run the command:  
 `pip install pyinstaller`  
+
+If `setuptools` is missing then run the command:
+`pip install setuptools`
 
 #### Pyinstaller for Ubuntu 16.04
 One way of installing Pyinstaller (especially if you followed the instructions from `Running the program from the source code` section) is to enter these commands:  
