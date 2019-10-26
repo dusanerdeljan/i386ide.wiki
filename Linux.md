@@ -28,7 +28,7 @@ To install gcc enter these commands:
 To check if you have ddd installed enter this command in the terminal:  
 `ddd --version`  
   
-To install gcc enter this command:  
+To install ddd enter this command:  
 `sudo apt-get install ddd`  
 
 ## Running an executable file
@@ -194,5 +194,86 @@ To make sure that the i386ide file can be executed do the following:
 1. Right click on the i386ide file, and go to properties
 2. Go to permissions tab
 3. Make sure the box is checked next to the `Allow executing file as program` option.
-  
 
+# Fedora
+  
+We managed to get i386ide working on Fedora 30.1.2.  
+
+This guide may not work on earlier versions of Fedora.
+
+## Common prerequisites
+To properly run, compile and debug [gcc](https://gcc.gnu.org/) and [ddd](https://www.gnu.org/software/ddd/) are required.
+
+### GCC
+To check if you have gcc installed enter this command in the terminal:  
+`gcc --version`  
+It should list the version of the installed gcc, or tell you if it is not installed.
+For 64-bit operating systems gcc-multilib is also needed.
+
+To install gcc enter these commands:  
+`sudo dnf install gcc`  
+`sudo yum install gcc gcc-c++`  
+`sudo dnf install glibc-devel.i686`    
+
+
+### DDD
+To check if you have ddd installed enter this command in the terminal:  
+`ddd --version`  
+  
+To install ddd enter this command:  
+`sudo dnf install ddd`  
+
+## Running an executable file
+Same [procedure for running](https://github.com/dusanerdeljan/i386ide/wiki/Linux#running-an-executable-file) as it is for Ubuntu.
+
+## Installing and uninstalling using scripts
+Same [procedure for install and uninstall](https://github.com/dusanerdeljan/i386ide/wiki/Linux#installing-and-uninstalling-using-scripts) as it is for Ubuntu.
+
+## Running the program from the source code
+To run this program from the source code you need Python 3.6 or higher and you have to install PySide2 library.  
+Run command is `python3 main.py`  
+
+Make sure you have software listed in Common prerequisites installed.
+
+
+### Updating your files
+First you should make sure your files are updated by using these commands:  
+`sudo dnf check-update`  
+`sudo dnf upgrade`  
+
+You can also restart your computer to make sure all updates are installed and are being used.
+
+### Fedora 30.1.2 or higher
+Python 3.7 should come preinstalled on Fedora 30.1.2.
+
+It is easy to install Pyside2 using pip.
+
+#### PIP
+To check if pip is installed for python 3.7 run this command in the terminal:  
+`pip3 --version`  
+If it is not installed, you should run this command to install it:  
+`sudo dnf install python3-pip`  
+
+Now you can use pip3 to install additional libraries.
+
+#### Pyside2
+Now that you have pip3 installed, simply use the following command to install Pyside2:  
+`pip3 install pyside2`
+
+After pyside2 is installed, you should be able to run the program from source code.  
+Simply position yourself in the folder that contains the main.py file, and run it by using the command:  
+`python3 main.py`  
+
+## Making your own executable with Pyinstaller
+It is possible to make your own executable from the source code by using Pyinstaller.
+
+First follow the steps from `Running the program from the source code` section for the Fedora version.
+
+
+#### Pyinstaller for Fedora 30.1.2 or higher
+To install pyinstaller just run the command:  
+`pip install pyinstaller`  
+
+### Using the pyinstaller
+
+It is the same [procedure for using the pyinstaller](https://github.com/dusanerdeljan/i386ide/wiki/Linux#using-the-pyinstaller)  as it is for Ubuntu.
