@@ -4,7 +4,8 @@ There are many ways i386ide can be used. It can be run directly from the source 
 
 ## Compatible operating systems
 
-Our IDE was designed to run on Ubuntu Linux, but it could potentially also run on different distributions of Linux with some additional setup.
+Our IDE was designed to run on Ubuntu Linux, but it can also run on many different distributions of Linux.  
+For more information, visit the [Linux](https://github.com/dusanerdeljan/i386ide/wiki/Linux) section of this guide.
 
 It was not tested on Windows or Mac OS, and it will most likely not work on those systems out of the box.
 
